@@ -1,0 +1,13 @@
+# Claude Code
+.claude/settings.json
+.claude/hooks/
+.claude/memory/
+
+# Session logs (personal learner data)
+memory/sessions/
+
+# OS
+.DS_Store
+
+# ralphex progress logs
+.ralphex/progress/
